@@ -940,7 +940,7 @@ void report_on_single_game() {
 	if (optM) {
 		int imin, imax;
 		void (*fns[3])(int) = { outmove, outmovec, outmovex };
-		void (*outmovefn)();
+		void (*outmovefn)(int);
 
 		/* 1..3 moves / 4..6 init / 7..9 both */
 		imin = ((optM < 4) ? initct : 0);

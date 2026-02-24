@@ -433,7 +433,7 @@ static void stoline(char *buf) {
 	readmove(buf);
 }
 
-static void (*inputline[])() = {
+static void (*inputline[])(char*) = {
 	inline0, inline1, iniline, stoline
 };
 
